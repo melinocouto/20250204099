@@ -1,0 +1,138 @@
+```html
+\
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pessoal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #263445;
+        }
+
+        header {
+            background: linear-gradient(135deg, #12365a, #168aad);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        nav {
+            background: #092c4c;
+            padding: 16px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #70d6ff;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #0001;
+            text-align: center;
+        }
+
+        footer {
+            background: #092c4c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 700px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>Bem-vindo ao Meu Website Pessoal</h1>
+    <p>Ha'u-nia Website Pessoal</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#habilidade">Habilidade</a>
+    <a href="#kontaktu">Kontaktu</a>
+</nav>
+
+<div class="container">
+
+    <section id="perfil" class="card">
+        <h2>Perfil Pessoal</h2>
+        <p>Bem-vindo! Nee mak hau-nia website pessoal.</p>
+    </section>
+
+    <br>
+
+    <div class="cards">
+
+        <div class="card" id="habilidade">
+            <h2>Habilidade</h2>
+            <p>HTML, CSS, JavaScript, Python no Django.</p>
+        </div>
+
+        <div class="card">
+            <h2>Projetu</h2>
+            <p>Hau-nia projetu no atividade sira.</p>
+        </div>
+
+        <div class="card" id="kontaktu">
+            <h2>Kontaktu</h2>
+            <p>Email: ita-nia-email@gmail.com</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Website Pessoal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
